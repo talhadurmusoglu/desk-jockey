@@ -104,6 +104,10 @@ Uygulamalar'a sürüklerken **Değiştir**'i seç.)*
 **^** okuna tıkla. Ayarlar ve çıkış için simgeye sağ tıkla. Başlat menüsünde "Desk Jockey" diye
 aratarak da açabilirsin.
 
+**Güncellemeler:** Yeni sürüm çıkınca Desk Jockey haber verir; **Güncelle**'ye basman yeterli.
+*(1.0.0 kullanıyorsan: simgeye sağ tıkla → **Desk Jockey'den çık**, sonra 1.1.0 zip'indeki
+`DeskJockey.exe`'yi eskisinin üzerine kopyala. Bundan sonrası kendiliğinden.)*
+
 ---
 
 ## 🎮 Wallpaper Engine
