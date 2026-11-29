@@ -84,6 +84,10 @@ olarak durur. Ayarlara ve çıkışa oradan ulaşırsın.
 **Bilgisayar açılınca kendiliğinden başlasın mı?** Menü çubuğu simgesi → **Ayarlar…** →
 **Girişte başlat**.
 
+**Güncellemeler:** Yeni sürüm çıkınca Desk Jockey haber verir. **Güncelle**'ye basman yeterli; kendisi
+indirip kurar ve yeniden açılır. *(1.0.0 kullanıyorsan bu özellik sende yok: 1.1.0'ı bir kez elle indir,
+Uygulamalar'a sürüklerken **Değiştir**'i seç.)*
+
 ---
 
 ## 🪟 Windows'a kurulum
@@ -165,8 +169,9 @@ modunda animasyonlar tamamen durur. Müzik çalarken bile Mac'te Etkinlik Monit�
 <details>
 <summary><b>Bilgilerimi bir yere gönderiyor mu?</b></summary>
 
-Hayır. Hesap yok, takip yok, reklam yok. Uygulamanın internete tek çıktığı yer, kapağı
-bulamadığında Apple Music, Spotify ya da YouTube'dan **kapak resmini** indirmesi.
+Hayır. Hesap yok, takip yok, reklam yok. Uygulama internete yalnızca iki iş için çıkar: kapağı
+bulamadığında Apple Music, Spotify ya da YouTube'dan **kapak resmini** indirmek ve günde bir kez
+GitHub'a **son sürüm numarasını** sormak (Ayarlar'dan kapatılabilir).
 </details>
 
 <details>
