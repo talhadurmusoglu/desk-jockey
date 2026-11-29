@@ -1,0 +1,19 @@
+name: 💡 Fikir öner
+description: Yeni bir özellik, animasyon, karakter ya da iyileştirme
+labels: ["fikir"]
+body:
+  - type: textarea
+    id: fikir
+    attributes:
+      label: Fikrin ne?
+      description: DJ ne yapsın, sahnede ne olsun, neyi değiştirelim?
+    validations:
+      required: true
+  - type: textarea
+    id: neden
+    attributes:
+      label: Neden güzel olur? (isteğe bağlı)
+  - type: textarea
+    id: ornek
+    attributes:
+      label: Örnek görsel ya da bağlantı (varsa)

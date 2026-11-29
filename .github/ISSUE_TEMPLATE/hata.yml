@@ -1,0 +1,42 @@
+name: 🐞 Hata bildir
+description: Bir şey bozuk ya da beklediğin gibi çalışmıyor
+labels: ["hata"]
+body:
+  - type: dropdown
+    id: sistem
+    attributes:
+      label: Hangi sürüm?
+      options:
+        - Mac
+        - Windows (uygulama)
+        - Wallpaper Engine
+    validations:
+      required: true
+  - type: dropdown
+    id: kaynak
+    attributes:
+      label: Hangi müzik uygulaması?
+      multiple: true
+      options:
+        - Spotify
+        - Apple Music / Müzik
+        - YouTube
+        - YouTube Music
+        - Fark etmiyor
+  - type: textarea
+    id: ne-oldu
+    attributes:
+      label: Ne oldu?
+      description: Ne yaptın, ne oldu, ne olmasını bekliyordun?
+    validations:
+      required: true
+  - type: textarea
+    id: ekran
+    attributes:
+      label: Ekran görüntüsü ya da video (varsa)
+      description: Buraya sürükleyip bırakabilirsin.
+  - type: input
+    id: surum
+    attributes:
+      label: Desk Jockey sürümü (biliyorsan)
+      description: "Mac: menü → Hakkında. Windows: tepsi simgesi → Ayarlar."
