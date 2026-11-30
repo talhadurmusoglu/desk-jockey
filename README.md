@@ -10,6 +10,8 @@ kapak LED ekrana çıkar, ışıklar kapağın rengine bürünür, kalabalık da
 [**⬇️ İndir (Mac ve Windows)**](https://github.com/talhadurmusoglu/desk-jockey/releases/latest)
 &nbsp;·&nbsp;
 [**🐞 Hata bildir / 💡 Fikir öner**](https://github.com/talhadurmusoglu/desk-jockey/issues/new/choose)
+&nbsp;·&nbsp;
+[🇬🇧 English](README.en.md)
 
 ![Desk Jockey: kalabalığın ortasında DJ kabini](images/01-caliyor.jpg)
 
@@ -44,6 +46,31 @@ kapak LED ekrana çıkar, ışıklar kapağın rengine bürünür, kalabalık da
     <td><img src="images/06-uyku.jpg" alt="DJ uyuyor"><br><sub>Uzun süre müzik yoksa: uyku</sub></td>
   </tr>
 </table>
+
+---
+
+## 🎄 2.1'de yeni
+
+- 🎅 **Yılbaşı modu:** 1 Aralık – 6 Ocak arası kendiliğinden açılır. Tavanda yanıp sönen yılbaşı ışıkları, çalarken
+  yağan piksel kar, kalabalıkta maytaplar ve DJ'de, ekipte, hatta kendi çizdiğin DJ'lerde Noel Baba şapkası.
+  **31 Aralık gece yarısı** LED ekranda son 10 saniye geri sayılır, sonra yeni yıl, konfeti ve coşku!
+  İstersen Ayarlar'dan hep açık ya da kapalı yapabilirsin.
+- 📊 **Dinleme özeti:** menüde **Dinleme özeti…**: son 7 günde, bu ayda ve geçen ayda ne kadar müzik dinlediğin,
+  en çok dinlediğin sanatçılar ve şarkılar, en yoğun saatin. Her pazartesi geçen haftanın, her ayın 1'inde geçen
+  ayın özeti LED panoda kayar. Bu bilgiler yalnızca senin bilgisayarında tutulur.
+- 🇬🇧 **İngilizce:** Uygulama, DJ editörü ve bu sayfa artık İngilizce de. Ayarlar → Genel → **Dil**'den
+  Türkçe ya da English seçebilirsin.
+- 🪟 **Windows'ta videolu arka plan:** Mac'teki gibi, izlediğin YouTube videosu sahnenin arkasında sessizce oynar
+  (Chrome/Edge eklentisiyle, yalnızca şarjdayken).
+
+<table>
+  <tr>
+    <td><img src="images/15-yilbasi.jpg" alt="Yılbaşı modu"><br><sub>Yılbaşı modu: ışıklar, kar, maytaplar ve şapkalar</sub></td>
+    <td><img src="images/16-geri-sayim.jpg" alt="Gece yarısı geri sayımı"><br><sub>31 Aralık gece yarısı geri sayım</sub></td>
+  </tr>
+</table>
+
+<img src="images/17-dinleme-ozeti.jpg" alt="Dinleme özeti" width="420"><br><sub>Dinleme özeti (örnek)</sub>
 
 ---
 
@@ -171,9 +198,10 @@ görünür.
      `ChromeExtension` klasörünü seç.
   4. YouTube ya da YouTube Music'te bir şey çal.
 
-**Bonus (Mac):** Ayarlardan **Videoyu arka planda oynat** seçeneğini açarsan, izlediğin video sessizce
+**Bonus:** Ayarlardan **Videoyu arka planda oynat** seçeneğini açarsan, izlediğin video sessizce
 sahnenin arkasında oynar. Bu özellik pil yememek için sadece bilgisayar şarjdayken çalışır; pilde
-videonun küçük resmi gösterilir.
+videonun küçük resmi gösterilir. Mac'te yukarıdaki Chrome eklentisi, Windows'ta Ayarlar → YouTube →
+**Chrome / Edge eklentisini kur…** ile kurulan eklenti gerekir (YouTube'un tanınması için Windows'ta eklenti şart değil).
 
 ---
 
@@ -217,6 +245,9 @@ Hayır. Hesap yok, takip yok, reklam yok. Uygulama internete yalnızca şu işle
 **Müziğe göre ışıklar** açıksa uygulama bilgisayarda çalan sesi dinler. Ses **kaydedilmez,
 saklanmaz, hiçbir yere gönderilmez**; yalnızca ritmi ve ışıkları hesaplamak için anlık kullanılır.
 Mac bu ayarı ilk açtığında "Sistem Sesi Kaydı" izni ister (macOS 14.2 ve üstü gerekir).
+
+**Dinleme özeti** için hangi şarkıyı ne kadar dinlediğin yalnızca bilgisayarındaki bir dosyada tutulur
+(bir yıldan eskisi silinir) ve hiçbir yere gönderilmez.
 </details>
 
 <details>
