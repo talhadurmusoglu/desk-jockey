@@ -28,7 +28,7 @@ kapak LED ekrana çıkar, ışıklar kapağın rengine bürünür, kalabalık da
 - 🖼️ **Kendi arka planın.** Sahnenin arkasına istediğin resmi ya da videoyu koyabilirsin.
 - 🔋 **Bilgisayarını yormaz.** Masaüstü görünmüyorken, müzik dururken ya da pil tasarrufu açıkken
   animasyonlar tamamen durur.
-- 👤 **Erkek ya da kadın DJ:** hangisini istersen.
+- 👤 **DJ'in senin seçimin:** erkek, kadın ya da editörde kendi çizdiğin DJ.
 
 <table>
   <tr>
@@ -44,6 +44,38 @@ kapak LED ekrana çıkar, ışıklar kapağın rengine bürünür, kalabalık da
     <td><img src="images/06-uyku.jpg" alt="DJ uyuyor"><br><sub>Uzun süre müzik yoksa: uyku</sub></td>
   </tr>
 </table>
+
+---
+
+## 🆕 2.0'da yeni
+
+- 🎨 **DJ editörü:** DJ'i kendin çiz. Yüzü kare kare boyayabilir ya da bir **fotoğraftan otomatik
+  dönüştürebilirsin**. Daha detaylı yüz için 36×40 ve 72×80 seçenekleri var. Kıyafetin rengi, saçın,
+  rujun… hepsi senin elinde. Yaptığın DJ'i dosya olarak arkadaşına gönderebilirsin; o da
+  **Dosyadan al…** ile kendi sahnesine koyar.
+- 👯 **Kabin ekibi:** DJ'in yanında 3 ya da 5 kişilik bir ekip dans eder. Her birinin kendi tarzı var;
+  arada içki içer, alkışlar, telefonla video çeker, DJ'in yanına gelir.
+- 🍹 **İçecek seçimi:** kokteyl, bira, viski, şarap, kahve, enerji içeceği, su… ya da saate göre değişsin.
+- 💡 **Işık gösterisi:** *Sakin* mod pil dostu; *Canlı* modda tarayan ışıklar, lazerler, flaşlar ve
+  tavanda akan renkler. Işıklar artık kapaktaki 4 renge kadar rengi kullanır.
+- 🔊 **Müziğe göre ışıklar ve ritim:** isteğe bağlı. Bilgisayarda çalan sesi dinler, ışıklar ve dans
+  şarkının gerçek ritmine oturur.
+- 🎤 **Şarkı sözleri:** isteğe bağlı. Sözler, LED ekranın altındaki noktalı panoda şarkıyla birlikte akar.
+- 📀 **Pikap sahnesi artık her yerde:** sadece müzik dinlemek isteyenler için ahşap masada sakin bir pikap.
+  Artık Windows'ta ve Wallpaper Engine'de de seçilebilir.
+
+<table>
+  <tr>
+    <td><img src="images/10-ekip-icecek.jpg" alt="Kabin ekibi ve içecekler"><br><sub>5 kişilik kabin ekibi, herkesin elinde bira</sub></td>
+    <td><img src="images/11-canli-isik.jpg" alt="Canlı ışık gösterisi"><br><sub>Canlı ışık gösterisi: lazerler ve tarayan ışıklar</sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/12-sarki-sozleri.jpg" alt="Şarkı sözleri panosu"><br><sub>Şarkı sözleri LED panoda akar</sub></td>
+    <td><img src="images/13-pikap.jpg" alt="Pikap sahnesi"><br><sub>Pikap sahnesi</sub></td>
+  </tr>
+</table>
+
+<img src="images/14-dj-editoru.jpg" alt="DJ editörü"><br><sub>DJ editörü: menü çubuğu (Mac) ya da görev çubuğu simgesi (Windows) → <b>DJ editörü…</b></sub>
 
 ---
 
@@ -85,7 +117,7 @@ olarak durur. Ayarlara ve çıkışa oradan ulaşırsın.
 **Girişte başlat**.
 
 **Güncellemeler:** Yeni sürüm çıkınca Desk Jockey haber verir. **Güncelle**'ye basman yeterli; kendisi
-indirip kurar ve yeniden açılır. *(1.0.0 kullanıyorsan bu özellik sende yok: 1.1.0'ı bir kez elle indir,
+indirip kurar ve yeniden açılır. *(1.0.0 kullanıyorsan bu özellik sende yok: en son sürümü bir kez elle indir,
 Uygulamalar'a sürüklerken **Değiştir**'i seç.)*
 
 ---
@@ -105,7 +137,7 @@ Uygulamalar'a sürüklerken **Değiştir**'i seç.)*
 aratarak da açabilirsin.
 
 **Güncellemeler:** Yeni sürüm çıkınca Desk Jockey haber verir; **Güncelle**'ye basman yeterli.
-*(1.0.0 kullanıyorsan: simgeye sağ tıkla → **Desk Jockey'den çık**, sonra 1.1.0 zip'indeki
+*(1.0.0 kullanıyorsan: simgeye sağ tıkla → **Desk Jockey'den çık**, sonra en son sürümün zip'indeki
 `DeskJockey.exe`'yi eskisinin üzerine kopyala. Bundan sonrası kendiliğinden.)*
 
 ---
@@ -120,8 +152,10 @@ Steam'de Wallpaper Engine kullanıyorsan, ayrı uygulama yerine onu da seçebili
 3. Çalan şarkının görünmesi için Wallpaper Engine **Ayarlar → Genel** bölümünde
    **medya entegrasyonu**nu aç.
 
-Bu sürümün bir bonusu var: DJ ve kalabalık **şarkının gerçek ritmine** göre dans eder. DJ seçimi ve
-arka plan, duvar kağıdının sağ panelindeki ayarlarda.
+Bu sürümün bir bonusu var: DJ ve kalabalık **şarkının gerçek ritmine** göre dans eder, ışıklar müziğe
+tepki verir. Sahne (DJ kabini ya da pikap), DJ, içecek, kabin ekibi, ışık gösterisi, şarkı sözleri ve arka
+plan, duvar kağıdının sağ panelindeki ayarlarda. Editörde yaptığın DJ'ler şimdilik yalnızca uygulamada
+görünür.
 
 > Bilgisayarında hem uygulama hem Wallpaper Engine sürümü varsa ikisinden **birini** kullan.
 
@@ -166,16 +200,23 @@ videonun küçük resmi gösterilir.
 <summary><b>Pilimi bitirir mi?</b></summary>
 
 Hayır. Masaüstü görünmüyorken (örneğin tam ekran bir pencere açıkken), müzik dururken ve pil tasarrufu
-modunda animasyonlar tamamen durur. Müzik çalarken bile Mac'te Etkinlik Monitörü'nde enerji etkisi
-1'in altında ölçüldü.
+modunda animasyonlar tamamen durur. Pildeyken ışık gösterisini **Sakin**'de bırakmak en tasarruflusu;
+**Canlı** mod ve **Müziğe göre ışıklar** biraz daha fazla enerji harcar.
 </details>
 
 <details>
 <summary><b>Bilgilerimi bir yere gönderiyor mu?</b></summary>
 
-Hayır. Hesap yok, takip yok, reklam yok. Uygulama internete yalnızca iki iş için çıkar: kapağı
-bulamadığında Apple Music, Spotify ya da YouTube'dan **kapak resmini** indirmek ve günde bir kez
-GitHub'a **son sürüm numarasını** sormak (Ayarlar'dan kapatılabilir).
+Hayır. Hesap yok, takip yok, reklam yok. Uygulama internete yalnızca şu işler için çıkar:
+
+- Kapağı bulamadığında Apple Music, Spotify ya da YouTube'dan **kapak resmini** indirmek.
+- Günde bir kez GitHub'a **son sürüm numarasını** sormak (Ayarlar'dan kapatılabilir).
+- **Şarkı sözlerini** açtıysan, [lrclib.net](https://lrclib.net)'ten sözleri almak. Oraya yalnızca şarkının
+  adı, sanatçısı, albümü ve süresi gider.
+
+**Müziğe göre ışıklar** açıksa uygulama bilgisayarda çalan sesi dinler. Ses **kaydedilmez,
+saklanmaz, hiçbir yere gönderilmez**; yalnızca ritmi ve ışıkları hesaplamak için anlık kullanılır.
+Mac bu ayarı ilk açtığında "Sistem Sesi Kaydı" izni ister (macOS 14.2 ve üstü gerekir).
 </details>
 
 <details>
@@ -190,7 +231,13 @@ GitHub'a **son sürüm numarasını** sormak (Ayarlar'dan kapatılabilir).
 <details>
 <summary><b>Kendi karakterimi koyabilir miyim?</b></summary>
 
-Şimdilik sadece erkek ve kadın DJ var. Farklı bir görünüm istiyorsan aşağıdan fikir olarak yaz!
+Evet! **DJ editörü…**nü aç (Mac: menü çubuğu simgesi ya da Ayarlar → DJ; Windows: görev çubuğu simgesi
+ya da Ayarlar). Bir şablonla başla, yüzü boya ya da **📷 Referans fotoğraf ekle…** →
+**✨ Fotoğraftan dönüştür** ile bir fotoğraftan otomatik çıkar, sonra **Kaydet**. DJ'in hemen Ayarlar'daki
+DJ listesine gelir.
+
+Arkadaşına göndermek için **Dosyaya aktar…**; o da kendi editöründe **Dosyadan al…** der. Fotoğrafın
+kendisi DJ dosyasına eklenmez, yalnızca piksel çizim gider.
 </details>
 
 ---
