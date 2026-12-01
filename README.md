@@ -31,6 +31,7 @@ kapak LED ekrana çıkar, ışıklar kapağın rengine bürünür, kalabalık da
 - 🔋 **Bilgisayarını yormaz.** Masaüstü görünmüyorken, müzik dururken ya da pil tasarrufu açıkken
   animasyonlar tamamen durur.
 - 👤 **DJ'in senin seçimin:** erkek, kadın ya da editörde kendi çizdiğin DJ.
+- 🌉 **İki mekân:** kalabalığın ortasındaki kulüp ya da İstanbul'da Boğaz'a bakan bir çatı terası.
 
 <table>
   <tr>
@@ -44,6 +45,28 @@ kapak LED ekrana çıkar, ışıklar kapağın rengine bürünür, kalabalık da
   <tr>
     <td><img src="images/05-bosta-telefon.jpg" alt="DJ telefonuna bakıyor"><br><sub>Müzik durdu: telefona daldı</sub></td>
     <td><img src="images/06-uyku.jpg" alt="DJ uyuyor"><br><sub>Uzun süre müzik yoksa: uyku</sub></td>
+  </tr>
+</table>
+
+---
+
+## 🌇 2.2'de yeni
+
+- 🌉 **Yeni sahne: Gün batımı terası.** Ortaköy'de Boğaz'a bakan bir çatı terası: köprü, cami, vapurlar,
+  sedirde uyuyan kedi, kilimde dolaşan köpek. Gün doğumu, gündüz, gün batımı ve gece; yaz ve kış.
+  Gerçek saate ve takvime göre kendiliğinden değişir, istersen Ayarlar'dan sabitlersin. Çalan ve önceki
+  kapaklar masanın önünde, ampuller ritimde ışıldar.
+- ✨ **Kulüp baştan çizildi:** DJ, ekip, kabin, pikaplar, kapaklar, ışık huzmeleri, ayna küre, kalabalık ve
+  salon artık yüksek çözünürlükte. Her şey yine canlı, müzikle oynuyor.
+- 🌈 **Daha renkli ışıklar:** kapaktan 8 renge kadar alınır; huzmeler, lazerler, tavan, kolonlar ve kalabalık bu renklerle döner.
+- 📍 **Şarkı kartının yeri:** masaüstü simgelerine denk geliyorsa kartı başka bir köşeye al ya da gizle.
+
+<img src="images/18-teras-gunbatimi.jpg" alt="Gün batımı terası"><br><sub>Gün batımı terası: Boğaz'da akşam</sub>
+
+<table>
+  <tr>
+    <td><img src="images/19-teras-gece.jpg" alt="Terasta gece"><br><sub>Gece: köprü ve şehrin ışıkları</sub></td>
+    <td><img src="images/20-teras-kis.jpg" alt="Terasta kış"><br><sub>Kışın teras karla kaplanır</sub></td>
   </tr>
 </table>
 

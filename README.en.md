@@ -31,6 +31,7 @@ the cover goes up on the LED screen, the lights take on its colors and the crowd
 - 🔋 **Easy on your computer.** When the desktop isn't visible, the music is paused or battery saver is on,
   all animation stops.
 - 👤 **Your DJ, your choice:** male, female, or one you draw yourself in the editor.
+- 🌉 **Two venues:** a club in the middle of the crowd, or a rooftop terrace over the Bosphorus in Istanbul.
 
 <table>
   <tr>
@@ -44,6 +45,28 @@ the cover goes up on the LED screen, the lights take on its colors and the crowd
   <tr>
     <td><img src="images/05-bosta-telefon.jpg" alt="DJ on the phone"><br><sub>Music paused: phone time</sub></td>
     <td><img src="images/06-uyku.jpg" alt="DJ asleep"><br><sub>No music for a while: nap</sub></td>
+  </tr>
+</table>
+
+---
+
+## 🌇 New in 2.2
+
+- 🌉 **New scene: Sunset rooftop.** A rooftop terrace over the Bosphorus in Ortaköy, Istanbul: the bridge, the mosque,
+  ferries, a cat napping on the sofa, a dog wandering the rug. Sunrise, day, sunset and night; summer and winter.
+  Follows the real clock and calendar, or pick one in Settings. Now-playing and past covers sit on the table,
+  string lights pulse to the beat.
+- ✨ **Remastered club:** the DJ, crew, booth, decks, covers, light beams, mirror ball, crowd and hall are now high
+  resolution. Everything is still alive and moves with the music.
+- 🌈 **More colourful lights:** up to 8 colours taken from the cover, cycling through beams, lasers, canopy, columns and the crowd.
+- 📍 **Now-playing card position:** move the card to another corner (or hide it) if it covers your desktop icons.
+
+<img src="images/18-teras-gunbatimi.jpg" alt="Sunset rooftop"><br><sub>Sunset rooftop: evening on the Bosphorus</sub>
+
+<table>
+  <tr>
+    <td><img src="images/19-teras-gece.jpg" alt="Rooftop at night"><br><sub>Night: the bridge and city lights</sub></td>
+    <td><img src="images/20-teras-kis.jpg" alt="Rooftop in winter"><br><sub>In winter the terrace is covered in snow</sub></td>
   </tr>
 </table>
 
