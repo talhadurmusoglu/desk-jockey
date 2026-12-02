@@ -214,6 +214,9 @@ settings panel on the right. DJs you make in the editor only show up in the app 
      just opened.
   4. Play something on YouTube or YouTube Music.
 
+  After Desk Jockey updates, the extension may need a one-time `chrome://extensions` → **↻ Reload**
+  (see the FAQ).
+
 **Bonus:** Turn on **Play the video in the background** in settings and the video you're watching plays silently
 behind the scene. To save battery, this only works while charging; on battery the video's thumbnail is shown.
 On Mac it needs the Chrome extension above; on Windows, the extension from Settings → YouTube →
@@ -238,6 +241,21 @@ On Mac it needs the Chrome extension above; on Windows, the extension from Setti
   **System Settings → Privacy & Security → Automation**.
 - **Wallpaper Engine:** Make sure media integration is on.
 - On Mac, YouTube isn't recognized in browsers other than Chrome.
+</details>
+
+<details>
+<summary><b>I updated, but I can't control YouTube from the card or the menu. How do I update the Chrome extension?</b></summary>
+
+When Desk Jockey updates, the extension's files are refreshed automatically, but Chrome (and Edge) only read
+extensions loaded from your computer again after a **reload**. Once:
+
+1. Type `chrome://extensions` in your browser's address bar (`edge://extensions` in Edge).
+2. Find **Desk Jockey — YouTube**.
+3. Click the **↻ (Reload)** icon on its card.
+4. Refresh your open YouTube tab.
+
+Or quit the browser completely and open it again. On Mac, if the extension is out of date, the menu bar icon shows
+**⚠️ Update the YouTube extension…** with the same steps.
 </details>
 
 <details>

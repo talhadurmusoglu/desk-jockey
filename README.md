@@ -221,6 +221,9 @@ görünür.
      `ChromeExtension` klasörünü seç.
   4. YouTube ya da YouTube Music'te bir şey çal.
 
+  Desk Jockey güncellendikten sonra eklenti için bir kez `chrome://extensions` → **↻ Yeniden yükle** gerekebilir
+  (bkz. Sık sorulanlar).
+
 **Bonus:** Ayarlardan **Videoyu arka planda oynat** seçeneğini açarsan, izlediğin video sessizce
 sahnenin arkasında oynar. Bu özellik pil yememek için sadece bilgisayar şarjdayken çalışır; pilde
 videonun küçük resmi gösterilir. Mac'te yukarıdaki Chrome eklentisi, Windows'ta Ayarlar → YouTube →
@@ -245,6 +248,21 @@ videonun küçük resmi gösterilir. Mac'te yukarıdaki Chrome eklentisi, Window
   bölümünde Desk Jockey'nin altındaki Spotify ve Müzik'i aç.
 - **Wallpaper Engine:** Medya entegrasyonunun açık olduğundan emin ol.
 - YouTube'u Mac'te Chrome dışında bir tarayıcıda açıyorsan tanınmaz.
+</details>
+
+<details>
+<summary><b>Güncelledim ama YouTube'u kartta/menüde kumanda edemiyorum. Chrome eklentisini nasıl güncellerim?</b></summary>
+
+Desk Jockey güncellenince eklentinin dosyaları da kendiliğinden yenilenir, ama Chrome (ve Edge) bilgisayardan
+yüklenen eklentileri ancak **yeniden yükleyince** okur. Bir kerelik:
+
+1. Tarayıcının adres çubuğuna `chrome://extensions` yaz (Edge'de `edge://extensions`).
+2. **Desk Jockey — YouTube** eklentisini bul.
+3. Eklentinin kartındaki **↻ (Yeniden yükle)** simgesine bas.
+4. Açık YouTube sekmesini yenile.
+
+Ya da tarayıcıyı tamamen kapatıp yeniden aç. Mac'te eklenti eskiyse menü çubuğu simgesinde
+**⚠️ YouTube eklentisini güncelle…** çıkar; bu adımları oradan da görebilirsin.
 </details>
 
 <details>
