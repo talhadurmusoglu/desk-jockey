@@ -276,12 +276,19 @@ modunda animasyonlar tamamen durur. Pildeyken ışık gösterisini **Sakin**'de 
 <details>
 <summary><b>Bilgilerimi bir yere gönderiyor mu?</b></summary>
 
-Hayır. Hesap yok, takip yok, reklam yok. Uygulama internete yalnızca şu işler için çıkar:
+Varsayılan olarak hayır. Hesap yok, reklam yok. Uygulama internete yalnızca şu işler için çıkar:
 
 - Kapağı bulamadığında Apple Music, Spotify ya da YouTube'dan **kapak resmini** indirmek.
 - Günde bir kez GitHub'a **son sürüm numarasını** sormak (Ayarlar'dan kapatılabilir).
 - **Şarkı sözlerini** açtıysan, [lrclib.net](https://lrclib.net)'ten sözleri almak. Oraya yalnızca şarkının
   adı, sanatçısı, albümü ve süresi gider.
+- **Yalnızca izin verirsen:** anonim bir **kullanım sayacı** (aşağıya bak). Varsayılan olarak kapalıdır.
+
+**Anonim kullanım sayacı** isteğe bağlıdır ve baştan kapalıdır; ilk açılışta (ya da güncellemeden sonra bir kez) sorulur.
+Açarsan uygulama açıkken 15 dakikada bir şunları gönderir: rastgele üretilmiş bir kurulum kimliği, işletim sistemi
+(Mac ya da Windows), uygulama sürümü ve uygulamanın o an açık olduğu. Ad, e-posta, donanım kimliği, konum, şarkı bilgisi **asla**
+gönderilmez. Sunucu IP adresini saklamaz. Ayarlar → Genel → **Anonim kullanım sayısı gönder** kutusunu kapatırsan
+gönderim durur ve kimlik silinir. Wallpaper Engine sürümü hiçbir şey göndermez.
 
 **Müziğe göre ışıklar** açıksa uygulama bilgisayarda çalan sesi dinler. Ses **kaydedilmez,
 saklanmaz, hiçbir yere gönderilmez**; yalnızca ritmi ve ışıkları hesaplamak için anlık kullanılır.

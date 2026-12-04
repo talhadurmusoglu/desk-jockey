@@ -269,12 +269,20 @@ music is paused, and in battery saver mode. On battery, keeping the light show o
 <details>
 <summary><b>Does it send my data anywhere?</b></summary>
 
-No. No account, no tracking, no ads. The app only goes online for these:
+Not by default. No account, no ads. The app only goes online for these:
 
 - To download the **cover art** from Apple Music, Spotify or YouTube when it can't find it locally.
 - To ask GitHub for the **latest version number** once a day (can be turned off in Settings).
 - If you turned on **lyrics**, to fetch them from [lrclib.net](https://lrclib.net). Only the song's title, artist,
   album and duration are sent there.
+- **Only if you allow it:** an anonymous **usage counter** (see below). It is off by default.
+
+The **anonymous usage counter** is optional and off by default; you are asked on first launch (or once after an
+update). If you turn it on, the app sends the following every 15 minutes while it is open: a randomly generated install
+ID, the operating system (Mac or Windows), the app version, and the fact that the app is open. Your name, email, hardware ID,
+location or song information is **never** sent. The server does not store IP addresses. If you turn off Settings →
+General → **Send anonymous usage count**, sending stops and the ID is deleted. The Wallpaper Engine version sends
+nothing.
 
 When **Music-reactive lights** is on, the app listens to the audio playing on your computer. The audio is **never
 recorded, stored or sent anywhere**; it's only used in the moment to work out the beat and the lights. On Mac, turning
