@@ -139,20 +139,18 @@ Get the right file for your computer from the
 | 🪟 **Windows** | `Desk-Jockey-Windows-<version>.zip` | Windows 10 or 11. No installation needed. |
 | 🎮 **Wallpaper Engine** | [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3848285368) | Wallpaper Engine on Steam. |
 
-> **You'll see a security warning when installing, and that's normal.** I make Desk Jockey on my own and haven't
-> paid to have it notarized by Apple or Microsoft, so the system calls it an "unrecognized app" on first launch.
-> Allow it once with the steps below and it won't ask again.
+> **Windows may show a security warning when installing, and that's normal.** I haven't paid to have the app
+> certified for Windows, so it may call it an "unrecognized app" on first launch. Allow it once with the steps
+> below. The Mac version is notarized by Apple.
 
 ---
 
 ## 🍎 Installing on Mac
 
 1. Double-click the `.dmg` you downloaded. Drag the **Desk Jockey** icon onto the **Applications** folder next to it.
-2. Open **Desk Jockey** from Applications. macOS will say *"Desk Jockey" can't be opened*. Click **Done**.
-3. Open **System Settings → Privacy & Security** and scroll to the bottom. Next to
-   *"Desk Jockey" was blocked*, click **Open Anyway** and confirm with your password.
-4. Pick your DJ in the welcome window and click **Start**.
-5. Play a song in Spotify or Music. If macOS asks *"Desk Jockey" wants to control "Spotify"*, click **Allow**.
+2. Open **Desk Jockey** from Applications. If macOS says it was downloaded from the internet and asks, click **Open**.
+3. Pick your DJ in the welcome window and click **Start**.
+4. Play a song in Spotify or Music. If macOS asks *"Desk Jockey" wants to control "Spotify"*, click **Allow**.
    It's only needed to see the cover and where the song is.
 
 Done! Close the app window and look at your desktop 🎉
