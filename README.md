@@ -140,9 +140,9 @@ bilgisayarına uygun dosyayı indir:
 | 🪟 **Windows** | `Desk-Jockey-Windows-<sürüm>.zip` | Windows 10 veya 11. Kurulum gerekmez. |
 | 🎮 **Wallpaper Engine** | [Steam Atölyesi](https://steamcommunity.com/sharedfiles/filedetails/?id=3848285368) | Steam'de Wallpaper Engine. |
 
-> **Kurarken güvenlik uyarısı çıkacak, bu normal.** Desk Jockey'yi tek başıma yapıyorum ve uygulamayı
-> Apple ya da Microsoft'a ücretli onaylatmadım. O yüzden sistem ilk açılışta "tanınmayan uygulama" der.
-> Aşağıdaki adımlarla bir kez izin verdikten sonra bir daha sormaz.
+> **Windows'ta kurarken güvenlik uyarısı çıkabilir, bu normal.** Uygulamayı Microsoft'a ücretli
+> onaylatmadım, o yüzden Windows ilk açılışta "tanınmayan uygulama" diyebilir. Aşağıdaki adımlarla bir kez
+> izin vermen yeterli. Mac sürümü Apple tarafından onaylı (notarized).
 
 ---
 
@@ -150,12 +150,10 @@ bilgisayarına uygun dosyayı indir:
 
 1. İndirdiğin `.dmg` dosyasını çift tıklayarak aç. **Desk Jockey** simgesini yanındaki
    **Applications** (Uygulamalar) klasörüne sürükle.
-2. Uygulamalar klasöründen **Desk Jockey**'yi aç. macOS *"Desk Jockey açılamadı"* diyecek.
-   **Bitti**'ye bas.
-3. **Sistem Ayarları → Gizlilik ve Güvenlik**'i aç ve sayfanın en altına in.
-   *"Desk Jockey engellendi"* yazısının yanındaki **Yine de Aç**'a bas, parolanla onayla.
-4. Karşılama penceresinden DJ'ini seç ve **Başla**'ya bas.
-5. Spotify ya da Müzik'te bir şarkı çal. macOS *"Desk Jockey, Spotify'ı denetlemek istiyor"* diye
+2. Uygulamalar klasöründen **Desk Jockey**'yi aç. macOS internetten indirildiğini söyleyip sorarsa
+   **Aç**'a bas.
+3. Karşılama penceresinden DJ'ini seç ve **Başla**'ya bas.
+4. Spotify ya da Müzik'te bir şarkı çal. macOS *"Desk Jockey, Spotify'ı denetlemek istiyor"* diye
    sorarsa **İzin Ver**'e bas. Bu izin sadece kapağı ve şarkının nerede olduğunu görmek için gerekiyor.
 
 Bitti! Uygulamayı kapatıp masaüstüne bak 🎉
